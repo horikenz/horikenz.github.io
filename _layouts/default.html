@@ -92,6 +92,23 @@
       color: #666;
       text-align: center;
     }
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem 0;
+      }
+      header {
+        margin-bottom: 1.25rem;
+        padding: 0 0.75rem 0.6rem;
+      }
+      main {
+        padding: 1.25rem 0.9rem;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      footer {
+        padding: 0 0.75rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -100,14 +117,7 @@
     <nav>
       <a href="{{ '/' | relative_url }}">トップ</a>
       <a href="{{ '/keireki/' | relative_url }}">私の経歴</a>
-      <a href="{{ '/mcorp-and-k/' | relative_url }}">M 社と K</a>
+      <a href="{{ '/m-sha-to-k/' | relative_url }}">M 社と K</a>
     </nav>
   </header>
-  <main>
-    {{ content }}
-  </main>
-  <footer>
-    <p>&copy; {{ site.title }}</p>
-  </footer>
-</body>
-</html>
+
