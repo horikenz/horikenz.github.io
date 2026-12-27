@@ -1,0 +1,11 @@
+title: 堀内 健
+lang: ja
+markdown: kramdown
+collections:
+  mcorp-and-k:
+    output: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
