@@ -7,7 +7,11 @@ title: 私の経歴
 
 ---
 
-<https://x.gd/nSuAQ>
+<https://x.gd/Fcxxw>
+
+<div class="qr-block">
+  <img src="{{ '/assets/qr.background.png' | relative_url }}" alt="私の経歴の QR コード">
+</div>
 
 ---
 

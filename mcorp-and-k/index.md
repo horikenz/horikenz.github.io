@@ -24,13 +24,17 @@ chapters:
   - "🏛堂々たる人生.md"
 ---
 
-# M 社と K
+# **M 社と K**
 
-<https://x.gd/LpEONw>
+---
+
+<https://x.gd/1d1fw>
 
 <div class="qr-block">
-  <img src="{{ '/assets/qr_mcorp-and-k.png' | relative_url }}" alt="M 社と K 目次の QR コード">
+  <img src="{{ '/assets/qr.mcorp-and-k.png' | relative_url }}" alt="M 社と K 目次の QR コード">
 </div>
+
+---
 
 {% for fname in page.chapters %}
   {% assign ch_path = "_mcorp-and-k/" | append: fname %}
