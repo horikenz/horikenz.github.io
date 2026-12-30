@@ -15,5 +15,6 @@ title: 堀内健の記録
 
 ---
 
+- [堀内家の終戦と戦後]({{ '/after-the-war/' | relative_url }})
 - [私の経歴]({{ '/background/' | relative_url }})
 - [M 社と K]({{ '/mcorp-and-k/' | relative_url }})
