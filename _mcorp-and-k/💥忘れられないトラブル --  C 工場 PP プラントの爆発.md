@@ -2,6 +2,7 @@
 layout: default
 title: "💥忘れられないトラブル: C 工場 PP プラントの爆発"
 permalink: /mcorp-and-k/1qtEfrRu/
+author: 堀内 寛己
 ---
 
 # 💥忘れられないトラブル -- C 工場 PP プラントの爆発事故

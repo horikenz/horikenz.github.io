@@ -1,7 +1,7 @@
 ---
 layout: default
 title: M 社と K
-permalink: /mcorp-and-k/
+author: 堀内 寛己
 chapters:
   - "📘時代の最先端.md"
   - "🔧最初の配属先 -- 動力課.md"

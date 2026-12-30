@@ -2,6 +2,7 @@
 layout: default
 title: "🏭再び I 工場へ"
 permalink: /mcorp-and-k/1hnIdGMA/
+author: 堀内 寛己
 ---
 
 # 🏭再び I 工場へ

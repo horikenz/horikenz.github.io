@@ -2,6 +2,7 @@
 layout: default
 title: "🧪失意の EPDM 開発"
 permalink: /mcorp-and-k/18QoOFTh/
+author: 堀内 寛己
 ---
 
 # 🧪失意の EPDM 開発

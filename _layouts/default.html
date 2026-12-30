@@ -125,7 +125,7 @@
     {{ content }}
   </main>
   <footer>
-    <p>&copy; 堀内寛己</p>
+    <p>&copy; {{ page.author | default: site.author }}</p>
   </footer>
 </body>
 </html>

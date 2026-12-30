@@ -2,6 +2,7 @@
 layout: default
 title: "🧱 M 社を救った越権行為 -- 中国との交渉"
 permalink: /mcorp-and-k/17AxRLDp/
+author: 堀内 寛己
 ---
 
 # 🧱 M 社を救った越権行為 -- 中国との交渉

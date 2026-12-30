@@ -2,6 +2,7 @@
 layout: default
 title: "🛠アメリカ製は使えない --  HDPE ペレタイザー国産化の幕開け"
 permalink: /mcorp-and-k/11D2GZ-K/
+author: 堀内 寛己
 ---
 
 # 🛠アメリカ製は使えない --  HDPE ペレタイザー国産化の幕開け

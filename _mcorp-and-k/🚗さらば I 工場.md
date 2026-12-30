@@ -2,6 +2,7 @@
 layout: default
 title: "🚗さらば I 工場"
 permalink: /mcorp-and-k/1CWNWUr0/
+author: 堀内 寛己
 ---
 
 # 🚗さらば I 工場
